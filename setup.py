@@ -13,7 +13,8 @@ setup(
         "numpy",
         "pymatgen",
         "shap",  # Assuming SHAP explainability is used
-        "ase",   # If Atomic Simulation Environment is required
+        "ase",
+        "matplotlib",
     ],
     extras_require={
         "dev": ["pytest", "black", "flake8"],
