@@ -13,11 +13,13 @@ setup(
         "numpy",
         "pymatgen",
         "shap",  # Assuming SHAP explainability is used
-        "ase",   # If Atomic Simulation Environment is required
+        "ase",
+        "matplotlib",
     ],
     extras_require={
         "dev": ["pytest", "black", "flake8"],
         "notebooks": ["jupyter", "nglview"],
+        "oc20": ["torch>=2.0", "lmdb", "torch-geometric"],
     },
     classifiers=[
         "Programming Language :: Python :: 3",
